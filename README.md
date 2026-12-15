@@ -22,7 +22,7 @@
 - **Istalgan ilovada diktovka.** Telegram, Word, brauzer, kod muharriri. Chap **Alt** ni bosib turib gapirasiz, qoʻyib yuborganingizda matn oʻsha joyga joylashtiriladi.
 - **Oʻzbek tili uchun maxsus model.** Kotib Uzbek STT nutqni oʻzbek tilida taniydi.
 - **Tinish belgilari va bosh harflar avtomatik.** Gap boshidagi harflar, nuqta va vergullar oʻzi qoʻyiladi.
-- **Internetsiz ishlaydi.** Model birinchi ishga tushirishda bir marta yuklab olinadi. Shundan keyin ovozingiz kompyuteringizdan chiqmaydi.
+- **Internetsiz ham ishlaydi.** Internet boʻlsa, oʻzbekcha nutq Google Gemini orqali aniqroq yoziladi. Internet boʻlmasa, Flawless kompyuterning oʻzida yozadi. Rus va ingliz tili har doim kompyuterda yoziladi.
 - **Tez.** Videokarta (Vulkan) boʻlsa, undan foydalanadi; boʻlmasa, protsessorda ishlaydi.
 - **Oʻzbekcha interfeys.** Butun ilova oʻzbek tilida.
 - **Tarix va lugʻat.** Oxirgi diktovkalar saqlanadi. Ismlar va atamalarni lugʻatga qoʻshib, toʻgʻri yozilishini taʼminlaysiz.
@@ -48,7 +48,7 @@
 ## Savollar
 
 **Ovozim biror joyga yuboriladimi?**
-Yoʻq. Nutq shu kompyuterda matnga aylantiriladi.
+Faqat oʻzbekcha diktovka, va faqat internet boʻlganda, matnga aylantirish uchun Google'ga yuboriladi. Ovoz Flawless serverida saqlanmaydi. Internetsiz va rus yoki ingliz tilida hech narsa kompyuterdan chiqmaydi.
 
 **Boshqa tugmadan foydalansam boʻladimi?**
 Ha: **Sozlamalar → Umumiy → Diktovka tugmasi**.
@@ -61,7 +61,7 @@ Windows **Sozlamalar → Ilovalar → Flawless → Oʻchirish**.
 <details>
 <summary>English</summary>
 
-**Flawless** is an Uzbek voice-dictation app for Windows. Hold **Left Alt**, speak Uzbek, release, and the text is typed wherever your cursor is. It runs fully offline on your PC (speech model: Kotib Uzbek STT, with automatic capitalization and punctuation), uses your GPU through Vulkan when available, and has a complete Uzbek interface.
+**Flawless** is an Uzbek voice-dictation app for Windows. Hold **Left Alt**, speak Uzbek, release, and the text is typed wherever your cursor is. Online, Uzbek speech is transcribed by Google Gemini for better accuracy; offline, Flawless transcribes on your PC (Kotib Uzbek STT). Russian and English always stay on your PC. The audio is not stored on Flawless's server. It uses your GPU through Vulkan when available and has a complete Uzbek interface.
 
 Download the installer from [Releases](../../releases/latest). Windows 10/11, 64-bit.
 
